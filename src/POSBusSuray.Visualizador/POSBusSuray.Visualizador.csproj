@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>Resources\Images\icon.ico</ApplicationIcon>
+    <AssemblyName>POSBusSuray.Visualizador</AssemblyName>
+    <RootNamespace>POSBusSuray.Visualizador</RootNamespace>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Company>POSBUS Suray</Company>
+    <Product>Visualizador de Cierres de Caja</Product>
+    <Description>Aplicación de escritorio para visualizar cierres de caja sincronizados</Description>
+    <Copyright>Copyright © 2025 POSBUS Suray</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="8.0.*" />
+    <PackageReference Include="MaterialDesignThemes" Version="5.0.*" />
+    <PackageReference Include="MaterialDesignColors" Version="3.0.*" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="8.0.*" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.*" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.*" />
+    <PackageReference Include="LiveCharts.Wpf" Version="0.9.*" />
+    <PackageReference Include="ClosedXML" Version="0.102.*" />
+    <PackageReference Include="QuestPDF" Version="2024.*" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.*" />
+    <PackageReference Include="Serilog" Version="3.1.*" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.*" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="8.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Resources\Styles\" />
+    <Folder Include="Resources\Images\" />
+    <Folder Include="logs\" />
+    <Folder Include="exports\" />
+    <Folder Include="templates\" />
+  </ItemGroup>
+
+</Project>
